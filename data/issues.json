@@ -1,10 +1,94 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "issues": [
+    {
+      "id": "3214fb6bd934",
+      "title": "India is ageing rapidly. Its healthcare system is falling behind, and families are paying the price",
+      "summary": "India is ageing rapidly. Its healthcare system is falling behind, and families are paying the price The South First",
+      "category": "health",
+      "source": "Google News",
+      "date": "2026-12-28",
+      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
+      "business_opportunity": "Create a health insurance micro-product for low-income families with simple claim processes via mobile apps.",
+      "solution": "Integrate with Ayushman Bharat scheme for subsidized access. Build trust via local language support and community health camps.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "fc241795eb30",
+      "title": "Request for Applications: 10.0 for Innovative Startups (India)",
+      "summary": "Request for Applications: 10.0 for Innovative Startups (India) fundsforNGOs",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-28",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
+      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "2ae5df19a8e6",
+      "title": "The Profit Report Card, India’s AI Epicentre & More…",
+      "summary": "The Profit Report Card, India’s AI Epicentre & More… Inc42",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-28",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
+      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "e6f899cf9250",
+      "title": "From boardrooms to remote villages, giving tech a human face: Sanjay Kalra's entrepreneurial journey",
+      "summary": "From boardrooms to remote villages, giving tech a human face: Sanjay Kalra's entrepreneurial journey Onmanorama",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-28",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
+      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "0ceac3129280",
+      "title": "Jalandhar: After potato crop losses, groundnut cultivation brings new hope to farmer",
+      "summary": "Jalandhar: After potato crop losses, groundnut cultivation brings new hope to farmer The Tribune",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-28",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
+      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "5f1d3dc30e51",
+      "title": "From restaurant raids to warning labels: How food safety became a hot-button issue in India in 2026",
+      "summary": "From restaurant raids to warning labels: How food safety became a hot-button issue in India in 2026 Moneycontrol.com",
+      "category": "nutrition",
+      "source": "Google News",
+      "date": "2026-12-27",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
+      "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
+      "market_potential": "medium"
+    },
     {
       "id": "0f1ff73a7db5",
       "title": "How India ate in 2026: The food trends that made it to our plates",
       "summary": "How India ate in 2026: The food trends that made it to our plates CNBC TV18",
+      "category": "nutrition",
+      "source": "Google News",
+      "date": "2026-12-27",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
+      "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "61b2eaf887d7",
+      "title": "India’s ethephon regulatory scrutiny puts fruit-ripening chemical industry under compliance pressure",
+      "summary": "India’s ethephon regulatory scrutiny puts fruit-ripening chemical industry under compliance pressure ET Chemicals",
       "category": "nutrition",
       "source": "Google News",
       "date": "2026-12-27",
@@ -23,6 +107,30 @@
       "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
       "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
       "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "003e47ba4f74",
+      "title": "India's Biochar Rules: What Regulatory Recognition Means for Farmers",
+      "summary": "India's Biochar Rules: What Regulatory Recognition Means for Farmers The Policy Edge",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-27",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
+      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "c39426fa6b6f",
+      "title": "US Farm Act 2026 and Its Implications for India’s Basmati Rice Exports",
+      "summary": "US Farm Act 2026 and Its Implications for India’s Basmati Rice Exports GK Today",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-27",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
+      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
       "market_potential": "medium"
     },
     {
@@ -71,6 +179,138 @@
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
       "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
       "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "f9e5105a1b90",
+      "title": "Looking Back & Ahead: Eat Right Movement — Reshaping how India thinks about food safety",
+      "summary": "Looking Back & Ahead: Eat Right Movement — Reshaping how India thinks about food safety The Tribune",
+      "category": "nutrition",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
+      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "866040771f7b",
+      "title": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise",
+      "summary": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise NDTV",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
+      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "c67fb9895735",
+      "title": "We teach entrepreneurship. But are we creating entrepreneurs?",
+      "summary": "We teach entrepreneurship. But are we creating entrepreneurs? ThePrint",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
+      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "df66489f6373",
+      "title": "Tech funding defies deal slump: $11.9 billion raised in 2026, rounds down 38%",
+      "summary": "Tech funding defies deal slump: $11.9 billion raised in 2026, rounds down 38% Telegraph India",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
+      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "4c6e8fd6c537",
+      "title": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month",
+      "summary": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month India Today",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
+      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "86fce1519ae5",
+      "title": "What to check before you join a startup in India in 2027",
+      "summary": "What to check before you join a startup in India in 2027 Wocult",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
+      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "cebf8efe5dae",
+      "title": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027",
+      "summary": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027 BusinessLine",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Create a direct farm-to-consumer marketplace eliminating middlemen and ensuring fair prices.",
+      "solution": "Integrate with eNAM (National Agriculture Market) for price discovery. Use FPO networks for farmer onboarding.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "82319b5fd6da",
+      "title": "El Niño is coming. Is India prepared for the challenges ahead?",
+      "summary": "El Niño is coming. Is India prepared for the challenges ahead? Down To Earth",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
+      "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "da8726cae9b6",
+      "title": "India's Foodgrain Output Hits a Record, but Crop Losses Hurt Farmers",
+      "summary": "India's Foodgrain Output Hits a Record, but Crop Losses Hurt Farmers Industry Odisha",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
+      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "8d8bf4a81f36",
+      "title": "India burns crop waste. Gadkari sees a Rs 22-lakh crore business opportunity",
+      "summary": "India burns crop waste. Gadkari sees a Rs 22-lakh crore business opportunity India Today",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
+      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "fc416a7a0409",
+      "title": "Easy loans, endless debt for Odisha women",
+      "summary": "Easy loans, endless debt for Odisha women The Hindu",
+      "category": "finance",
+      "source": "Google News",
+      "date": "2026-12-26",
+      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
+      "business_opportunity": "Launch a crop insurance tech platform simplifying claim filing for smallholder farmers.",
+      "solution": "Integrate with PMFBY (Pradhan Mantri Fasal Bima Yojana). Use satellite and weather data for automated claim assessment.",
       "market_potential": "medium"
     },
     {
@@ -134,30 +374,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "866040771f7b",
-      "title": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise",
-      "summary": "India's Startup Funding: Fewer Deals, Bigger Cheques And A Big Surprise NDTV",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "c67fb9895735",
-      "title": "We teach entrepreneurship. But are we creating entrepreneurs?",
-      "summary": "We teach entrepreneurship. But are we creating entrepreneurs? ThePrint",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
-      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
-      "market_potential": "medium"
-    },
-    {
       "id": "558380e3aab7",
       "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
       "summary": "Why Bengaluru Draws Half Of India’s AI Startup Funding Inc42",
@@ -167,18 +383,6 @@
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
       "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
       "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "86fce1519ae5",
-      "title": "What to check before you join a startup in India in 2027",
-      "summary": "What to check before you join a startup in India in 2027 Wocult",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
-      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
       "market_potential": "medium"
     },
     {
@@ -206,30 +410,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "cebf8efe5dae",
-      "title": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027",
-      "summary": "2026: A review of India’s agricultural achievements, key industry developments, challenges and priorities for 2027 BusinessLine",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
-      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "da8726cae9b6",
-      "title": "India's Foodgrain Output Hits a Record, but Crop Losses Hurt Farmers",
-      "summary": "India's Foodgrain Output Hits a Record, but Crop Losses Hurt Farmers Industry Odisha",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
-      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
-      "market_potential": "medium"
-    },
-    {
       "id": "b99829026c65",
       "title": "East-West Seed India and KVK Buldhana train farmers on biodiversity and good agricultural practices",
       "summary": "East-West Seed India and KVK Buldhana train farmers on biodiversity and good agricultural practices ED Times",
@@ -239,18 +419,6 @@
       "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
       "business_opportunity": "Create a direct farm-to-consumer marketplace eliminating middlemen and ensuring fair prices.",
       "solution": "Integrate with eNAM (National Agriculture Market) for price discovery. Use FPO networks for farmer onboarding.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "82319b5fd6da",
-      "title": "El Niño is coming. Is India prepared for the challenges ahead?",
-      "summary": "El Niño is coming. Is India prepared for the challenges ahead? Down To Earth",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
-      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
       "market_potential": "medium"
     },
     {
@@ -302,18 +470,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "4c6e8fd6c537",
-      "title": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month",
-      "summary": "At 17, Jharkhand boy cooks, codes and runs a tech startup earning Rs 70,000 a month India Today",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-26",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
-      "market_potential": "medium"
-    },
-    {
       "id": "e1c667c17953",
       "title": "India tech funding holds at $11.9B in 2026 as deal count falls 38%; acquisitions and IPOs slow",
       "summary": "India tech funding holds at $11.9B in 2026 as deal count falls 38%; acquisitions and IPOs slow Storyboard18",
@@ -362,30 +518,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "1f7363261197",
-      "title": "Wellness not mere absence of disease; focus must shift to preventive healthcare: Dr. Jitendra Singh",
-      "summary": "Wellness not mere absence of disease; focus must shift to preventive healthcare: Dr. Jitendra Singh DD News",
-      "category": "health",
-      "source": "Google News",
-      "date": "2026-12-25",
-      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Create a health insurance micro-product for low-income families with simple claim processes via mobile apps.",
-      "solution": "Integrate with Ayushman Bharat scheme for subsidized access. Build trust via local language support and community health camps.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "f9e5105a1b90",
-      "title": "Looking Back & Ahead: Eat Right Movement — Reshaping how India thinks about food safety",
-      "summary": "Looking Back & Ahead: Eat Right Movement — Reshaping how India thinks about food safety The Tribune",
-      "category": "nutrition",
-      "source": "Google News",
-      "date": "2026-12-25",
-      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
-      "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
-      "market_potential": "medium"
-    },
-    {
       "id": "d8994e254060",
       "title": "Budget 2027: India has mastered the art of the startup. Now comes the scale-up",
       "summary": "Budget 2027: India has mastered the art of the startup. Now comes the scale-up The Economic Times",
@@ -393,8 +525,8 @@
       "source": "Google News",
       "date": "2026-12-25",
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
-      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
+      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
       "market_potential": "medium"
     },
     {
@@ -405,8 +537,20 @@
       "source": "Google News",
       "date": "2026-12-25",
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
-      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
+      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
+      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "d62c47392240",
+      "title": "Bank of India suspends fund transfer services after cyber security incident",
+      "summary": "Bank of India suspends fund transfer services after cyber security incident ETLegalWorld",
+      "category": "finance",
+      "source": "Google News",
+      "date": "2026-12-25",
+      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
+      "business_opportunity": "Build a vernacular-language financial literacy app targeting rural women and SHG members.",
+      "solution": "Partner with NABARD and regional rural banks for distribution. Align content with RBI financial literacy guidelines.",
       "market_potential": "medium"
     },
     {
@@ -494,15 +638,15 @@
       "market_potential": "medium"
     },
     {
-      "id": "12582813865d",
-      "title": "India deepens use of artificial intelligence to overhaul healthcare delivery",
-      "summary": "India deepens use of artificial intelligence to overhaul healthcare delivery DD News",
-      "category": "health",
+      "id": "c833d1e70611",
+      "title": "National Human Rights Commission",
+      "summary": "National Human Rights Commission NHRC",
+      "category": "nutrition",
       "source": "Google News",
       "date": "2026-12-24",
-      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Develop an affordable telemedicine platform targeting rural India, connecting patients with specialists via low-bandwidth video.",
-      "solution": "Partner with PHCs (Primary Health Centres) and ASHA workers for last-mile delivery. Use government health data APIs for targeting.",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
+      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
       "market_potential": "medium"
     },
     {
@@ -513,8 +657,80 @@
       "source": "Google News",
       "date": "2026-12-24",
       "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
-      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
+      "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
+      "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "f9a8f564b6b6",
+      "title": "Strengthening India’s Deep-Tech Ecosystem",
+      "summary": "Strengthening India’s Deep-Tech Ecosystem Drishti IAS",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
+      "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "e38da71fa00d",
+      "title": "India's startup ecosystem sees funding reset in 2026 as investors turn selective - CNBC TV18",
+      "summary": "India's startup ecosystem sees funding reset in 2026 as investors turn selective - CNBC TV18 LinkedIn",
+      "category": "technology",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
+      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
+      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "9ecfbe42dea0",
+      "title": "The New Era of Indian Agriculture and Allied Sectors",
+      "summary": "The New Era of Indian Agriculture and Allied Sectors Press Information Bureau",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Create a direct farm-to-consumer marketplace eliminating middlemen and ensuring fair prices.",
+      "solution": "Integrate with eNAM (National Agriculture Market) for price discovery. Use FPO networks for farmer onboarding.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "d1108cb44b13",
+      "title": "How India’s farm sector has evolved over the past decade",
+      "summary": "How India’s farm sector has evolved over the past decade DD News",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
+      "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "660580350b01",
+      "title": "PM Modi Highlights Agricultural Growth, Crop Diversification and Technology at Kisan Tak Bharat Agriculture Conference | DD News",
+      "summary": "PM Modi Highlights Agricultural Growth, Crop Diversification and Technology at Kisan Tak Bharat Agriculture Conference | DD News DD News",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
+      "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "ce11d1532590",
+      "title": "Midland Microfin Limited Enters Southern India Through Strategic Business Transfer Agreement with SATYA MicroCapital Limited",
+      "summary": "Midland Microfin Limited Enters Southern India Through Strategic Business Transfer Agreement with SATYA MicroCapital Limited Business Standard",
+      "category": "finance",
+      "source": "Google News",
+      "date": "2026-12-24",
+      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
+      "business_opportunity": "Develop a unified dashboard for small merchants to manage UPI, credit, and inventory in one place.",
+      "solution": "Integrate with ONDC for e-commerce features. Offer in local languages with voice-first interface.",
       "market_potential": "medium"
     },
     {
@@ -554,42 +770,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "f9a8f564b6b6",
-      "title": "Strengthening India’s Deep-Tech Ecosystem",
-      "summary": "Strengthening India’s Deep-Tech Ecosystem Drishti IAS",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "e38da71fa00d",
-      "title": "India's startup ecosystem sees funding reset in 2026 as investors turn selective - CNBC TV18",
-      "summary": "India's startup ecosystem sees funding reset in 2026 as investors turn selective - CNBC TV18 LinkedIn",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "9ecfbe42dea0",
-      "title": "The New Era of Indian Agriculture and Allied Sectors",
-      "summary": "The New Era of Indian Agriculture and Allied Sectors Press Information Bureau",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
-      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
-      "market_potential": "medium"
-    },
-    {
       "id": "14f2f3900ed8",
       "title": "Women farmers remain invisible in India's digital agriculture push, finds report",
       "summary": "Women farmers remain invisible in India's digital agriculture push, finds report Down To Earth",
@@ -611,42 +791,6 @@
       "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
       "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
       "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "d1108cb44b13",
-      "title": "How India’s farm sector has evolved over the past decade",
-      "summary": "How India’s farm sector has evolved over the past decade DD News",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
-      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "660580350b01",
-      "title": "PM Modi Highlights Agricultural Growth, Crop Diversification and Technology at Kisan Tak Bharat Agriculture Conference | DD News",
-      "summary": "PM Modi Highlights Agricultural Growth, Crop Diversification and Technology at Kisan Tak Bharat Agriculture Conference | DD News DD News",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
-      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "ce11d1532590",
-      "title": "Midland Microfin Limited Enters Southern India Through Strategic Business Transfer Agreement with SATYA MicroCapital Limited",
-      "summary": "Midland Microfin Limited Enters Southern India Through Strategic Business Transfer Agreement with SATYA MicroCapital Limited Business Standard",
-      "category": "finance",
-      "source": "Google News",
-      "date": "2026-12-24",
-      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
-      "business_opportunity": "Build a vernacular-language financial literacy app targeting rural women and SHG members.",
-      "solution": "Partner with NABARD and regional rural banks for distribution. Align content with RBI financial literacy guidelines.",
       "market_potential": "medium"
     },
     {
@@ -830,27 +974,15 @@
       "market_potential": "medium"
     },
     {
-      "id": "d11fc8f619a6",
-      "title": "Affordable and Accessible Healthcare for All",
-      "summary": "Affordable and Accessible Healthcare for All Press Information Bureau",
-      "category": "health",
+      "id": "3cd0efe5f8cd",
+      "title": "India functional foods: $25bn opportunity faces regulatory squeeze",
+      "summary": "India functional foods: $25bn opportunity faces regulatory squeeze FoodNavigator.com",
+      "category": "nutrition",
       "source": "Google News",
       "date": "2026-12-23",
-      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Develop an affordable telemedicine platform targeting rural India, connecting patients with specialists via low-bandwidth video.",
-      "solution": "Partner with PHCs (Primary Health Centres) and ASHA workers for last-mile delivery. Use government health data APIs for targeting.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "a336d1790a7e",
-      "title": "India strengthens regional health cooperation as BIMSTEC adopts joint statement in Colombo",
-      "summary": "India strengthens regional health cooperation as BIMSTEC adopts joint statement in Colombo DD News",
-      "category": "health",
-      "source": "Google News",
-      "date": "2026-12-23",
-      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Build an AI-powered diagnostic tool that works offline on low-cost smartphones for community health workers.",
-      "solution": "Leverage India Stack (Aadhaar, UPI) for identity verification and payments. Pilot in one state before scaling.",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
+      "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
       "market_potential": "medium"
     },
     {
@@ -983,18 +1115,6 @@
       "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
       "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
       "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "3cd0efe5f8cd",
-      "title": "India functional foods: $25bn opportunity faces regulatory squeeze",
-      "summary": "India functional foods: $25bn opportunity faces regulatory squeeze FoodNavigator.com",
-      "category": "nutrition",
-      "source": "Google News",
-      "date": "2026-12-23",
-      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
-      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
       "market_potential": "medium"
     },
     {
@@ -1185,8 +1305,20 @@
       "source": "Google News",
       "date": "2026-12-22",
       "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Create a health insurance micro-product for low-income families with simple claim processes via mobile apps.",
-      "solution": "Integrate with Ayushman Bharat scheme for subsidized access. Build trust via local language support and community health camps.",
+      "business_opportunity": "Build an AI-powered diagnostic tool that works offline on low-cost smartphones for community health workers.",
+      "solution": "Leverage India Stack (Aadhaar, UPI) for identity verification and payments. Pilot in one state before scaling.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "aa047cd0cfc2",
+      "title": "The Air We Breathe: Leveraging the Private Sector’s Role in Addressing Air Pollution in India",
+      "summary": "The Air We Breathe: Leveraging the Private Sector’s Role in Addressing Air Pollution in India orfonline.org",
+      "category": "environment",
+      "source": "Google News",
+      "date": "2026-12-22",
+      "root_cause": "Environmental degradation stems from rapid urbanization, weak enforcement of pollution laws, inadequate waste management infrastructure, industrial emissions, and over-reliance on fossil fuels.",
+      "business_opportunity": "Build a waste-to-energy platform connecting municipal waste generators with recycling facilities.",
+      "solution": "Partner with municipal corporations under Swachh Bharat Mission. Use CSR funds from large corporates for initial setup.",
       "market_potential": "medium"
     },
     {
@@ -1211,18 +1343,6 @@
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
       "business_opportunity": "Create cybersecurity tools tailored for Indian SMEs that handle compliance with local data protection laws.",
       "solution": "Align with DPDP Act requirements. Offer compliance-as-a-service for businesses handling citizen data.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "aa047cd0cfc2",
-      "title": "The Air We Breathe: Leveraging the Private Sector’s Role in Addressing Air Pollution in India",
-      "summary": "The Air We Breathe: Leveraging the Private Sector’s Role in Addressing Air Pollution in India orfonline.org",
-      "category": "environment",
-      "source": "Google News",
-      "date": "2026-12-22",
-      "root_cause": "Environmental degradation stems from rapid urbanization, weak enforcement of pollution laws, inadequate waste management infrastructure, industrial emissions, and over-reliance on fossil fuels.",
-      "business_opportunity": "Launch an e-waste recycling service with doorstep pickup for urban households and businesses.",
-      "solution": "Register under Extended Producer Responsibility (EPR) framework. Partner with electronics brands for collection drives.",
       "market_potential": "medium"
     },
     {
@@ -1689,8 +1809,8 @@
       "source": "Google News",
       "date": "2026-12-21",
       "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
-      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
+      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
+      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
       "market_potential": "medium"
     },
     {
@@ -2066,6 +2186,18 @@
       "market_potential": "medium"
     },
     {
+      "id": "15a50eb53208",
+      "title": "MFIs Reinventing Financial Inclusion in India",
+      "summary": "MFIs Reinventing Financial Inclusion in India Elets BFSI",
+      "category": "finance",
+      "source": "Google News",
+      "date": "2026-12-20",
+      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
+      "business_opportunity": "Create a micro-lending platform using alternative credit scoring (mobile usage, utility payments).",
+      "solution": "Use India Stack (Account Aggregator + UPI) for underwriting. Partner with NBFCs for lending capital.",
+      "market_potential": "medium"
+    },
+    {
       "id": "c1fa05eb760c",
       "title": "The biggest problem with Indian education is what we choose to measure",
       "summary": "The biggest problem with Indian education is what we choose to measure India Today",
@@ -2075,18 +2207,6 @@
       "root_cause": "Education gaps arise from underfunded public schools, teacher shortages and poor training, language barriers, urban-rural divide in access, and outdated curricula that don't align with market needs.",
       "business_opportunity": "Develop AI tutoring assistants that adapt to regional curricula and local languages.",
       "solution": "Leverage DIKSHA platform integration. Start with subjects with highest failure rates in board exams.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "15a50eb53208",
-      "title": "MFIs Reinventing Financial Inclusion in India",
-      "summary": "MFIs Reinventing Financial Inclusion in India Elets BFSI",
-      "category": "finance",
-      "source": "Google News",
-      "date": "2026-12-20",
-      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
-      "business_opportunity": "Develop a unified dashboard for small merchants to manage UPI, credit, and inventory in one place.",
-      "solution": "Integrate with ONDC for e-commerce features. Offer in local languages with voice-first interface.",
       "market_potential": "medium"
     },
     {
@@ -2169,8 +2289,8 @@
       "source": "Google News",
       "date": "2026-12-19",
       "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Develop an affordable telemedicine platform targeting rural India, connecting patients with specialists via low-bandwidth video.",
-      "solution": "Partner with PHCs (Primary Health Centres) and ASHA workers for last-mile delivery. Use government health data APIs for targeting.",
+      "business_opportunity": "Build an AI-powered diagnostic tool that works offline on low-cost smartphones for community health workers.",
+      "solution": "Leverage India Stack (Aadhaar, UPI) for identity verification and payments. Pilot in one state before scaling.",
       "market_potential": "medium"
     },
     {
@@ -2318,18 +2438,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "926aaab9da28",
-      "title": "Top Environmental Cases & Laws that Changed India",
-      "summary": "Top Environmental Cases & Laws that Changed India Finology Legal",
-      "category": "environment",
-      "source": "Google News",
-      "date": "2026-12-18",
-      "root_cause": "Environmental degradation stems from rapid urbanization, weak enforcement of pollution laws, inadequate waste management infrastructure, industrial emissions, and over-reliance on fossil fuels.",
-      "business_opportunity": "Create a carbon credit marketplace for Indian SMEs and agricultural operations.",
-      "solution": "Leverage CCTS (Indian Carbon Trading Scheme) framework. Start with agriculture and renewable energy sectors.",
-      "market_potential": "medium"
-    },
-    {
       "id": "46d884cea8e6",
       "title": "Maharashtra Food Safety Commissioner Issues Comprehensive Compliance Order For Spices And Condiments",
       "summary": "Maharashtra Food Safety Commissioner Issues Comprehensive Compliance Order For Spices And Condiments Legal 500",
@@ -2337,8 +2445,20 @@
       "source": "Google News",
       "date": "2026-12-18",
       "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
-      "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
+      "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
+      "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "926aaab9da28",
+      "title": "Top Environmental Cases & Laws that Changed India",
+      "summary": "Top Environmental Cases & Laws that Changed India Finology Legal",
+      "category": "environment",
+      "source": "Google News",
+      "date": "2026-12-18",
+      "root_cause": "Environmental degradation stems from rapid urbanization, weak enforcement of pollution laws, inadequate waste management infrastructure, industrial emissions, and over-reliance on fossil fuels.",
+      "business_opportunity": "Develop affordable air quality monitoring devices for schools and residential communities.",
+      "solution": "Collaborate with CPCB for data standards. Distribute through school networks and RWAs for community adoption.",
       "market_potential": "medium"
     },
     {
@@ -2990,9 +3110,9 @@
       "market_potential": "medium"
     },
     {
-      "id": "c1e21bf7a8e0",
-      "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
-      "summary": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium Ministry of External Affairs",
+      "id": "552596a0f94b",
+      "title": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs",
+      "summary": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs Reuters",
       "category": "nutrition",
       "source": "Google News",
       "date": "2026-12-16",
@@ -3002,15 +3122,15 @@
       "market_potential": "medium"
     },
     {
-      "id": "552596a0f94b",
-      "title": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs",
-      "summary": "EXCLUSIVE: Global confectionery, cola giants rally against India's near-school food curbs Reuters",
+      "id": "c1e21bf7a8e0",
+      "title": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium",
+      "summary": "India-Belgium Joint Statement on the visit of the Prime Minister of India to Belgium Ministry of External Affairs",
       "category": "nutrition",
       "source": "Google News",
       "date": "2026-12-16",
       "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
-      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
+      "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
+      "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
       "market_potential": "medium"
     },
     {
@@ -4154,6 +4274,18 @@
       "market_potential": "medium"
     },
     {
+      "id": "13862c20aff9",
+      "title": "Big Claims, Fragile Safety Nets: India’s Health-Care Crisis After 2014",
+      "summary": "Big Claims, Fragile Safety Nets: India’s Health-Care Crisis After 2014 inc.in",
+      "category": "nutrition",
+      "source": "Google News",
+      "date": "2026-12-14",
+      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
+      "business_opportunity": "Launch a fortified food product line targeting nutritional gaps identified in this region.",
+      "solution": "Collaborate with ICDS (Integrated Child Development Services) and anganwadi centres for distribution and awareness.",
+      "market_potential": "high"
+    },
+    {
       "id": "4e285ec0f5e4",
       "title": "India Smart Building Market Size, Outlook and Report 2035",
       "summary": "India Smart Building Market Size, Outlook and Report 2035 IMARC Group",
@@ -4785,8 +4917,8 @@
       "source": "Google News",
       "date": "2026-12-11",
       "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Develop an affordable telemedicine platform targeting rural India, connecting patients with specialists via low-bandwidth video.",
-      "solution": "Partner with PHCs (Primary Health Centres) and ASHA workers for last-mile delivery. Use government health data APIs for targeting.",
+      "business_opportunity": "Create a health insurance micro-product for low-income families with simple claim processes via mobile apps.",
+      "solution": "Integrate with Ayushman Bharat scheme for subsidized access. Build trust via local language support and community health camps.",
       "market_potential": "medium"
     },
     {
@@ -5133,8 +5265,32 @@
       "source": "Google News",
       "date": "2026-12-10",
       "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Create a direct farm-to-consumer marketplace eliminating middlemen and ensuring fair prices.",
+      "solution": "Integrate with eNAM (National Agriculture Market) for price discovery. Use FPO networks for farmer onboarding.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "041087b13e58",
+      "title": "India’s Agri-tech Revolution and Its Waste Problem",
+      "summary": "India’s Agri-tech Revolution and Its Waste Problem Frontline Magazine",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-10",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
       "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
       "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "716dd0bc3e61",
+      "title": "Microfinance defaults fall sharply, but lenders focus on bigger loans and safer borrowers - CNBC TV18",
+      "summary": "Microfinance defaults fall sharply, but lenders focus on bigger loans and safer borrowers - CNBC TV18 LinkedIn",
+      "category": "finance",
+      "source": "Google News",
+      "date": "2026-12-10",
+      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
+      "business_opportunity": "Develop a unified dashboard for small merchants to manage UPI, credit, and inventory in one place.",
+      "solution": "Integrate with ONDC for e-commerce features. Offer in local languages with voice-first interface.",
       "market_potential": "medium"
     },
     {
@@ -5147,30 +5303,6 @@
       "root_cause": "Infrastructure gaps result from rapid urban migration outpacing city planning, bureaucratic delays in project execution, land acquisition challenges, insufficient municipal funding, and fragmented governance.",
       "business_opportunity": "Launch a last-mile delivery infrastructure for rural e-commerce using local transport networks.",
       "solution": "Partner with India Post and CSC (Common Service Centres) for rural reach. Use electric vehicles for last-mile delivery.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "716dd0bc3e61",
-      "title": "Microfinance defaults fall sharply, but lenders focus on bigger loans and safer borrowers - CNBC TV18",
-      "summary": "Microfinance defaults fall sharply, but lenders focus on bigger loans and safer borrowers - CNBC TV18 LinkedIn",
-      "category": "finance",
-      "source": "Google News",
-      "date": "2026-12-10",
-      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
-      "business_opportunity": "Create a micro-lending platform using alternative credit scoring (mobile usage, utility payments).",
-      "solution": "Use India Stack (Account Aggregator + UPI) for underwriting. Partner with NBFCs for lending capital.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "041087b13e58",
-      "title": "India’s Agri-tech Revolution and Its Waste Problem",
-      "summary": "India’s Agri-tech Revolution and Its Waste Problem Frontline Magazine",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-10",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
-      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
       "market_potential": "medium"
     },
     {
@@ -5486,6 +5618,30 @@
       "market_potential": "medium"
     },
     {
+      "id": "c81fd3653040",
+      "title": "India's Water Security: Bridging Agricultural and Urban Efficiency",
+      "summary": "India's Water Security: Bridging Agricultural and Urban Efficiency orfonline.org",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-09",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Build a crop advisory platform using satellite imagery and weather data for smallholder farmers.",
+      "solution": "Partner with ICAR and state agriculture universities for data validation. Pilot with progressive farmers in one district.",
+      "market_potential": "medium"
+    },
+    {
+      "id": "d2360578a4c8",
+      "title": "India's cropped area, women's land ownership rise in agriculture census",
+      "summary": "India's cropped area, women's land ownership rise in agriculture census Business Standard",
+      "category": "agriculture",
+      "source": "Google News",
+      "date": "2026-12-09",
+      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
+      "business_opportunity": "Create a direct farm-to-consumer marketplace eliminating middlemen and ensuring fair prices.",
+      "solution": "Integrate with eNAM (National Agriculture Market) for price discovery. Use FPO networks for farmer onboarding.",
+      "market_potential": "medium"
+    },
+    {
       "id": "6b04707d1149",
       "title": "Environment and sustainable development in India",
       "summary": "Environment and sustainable development in India Britannica",
@@ -5498,18 +5654,6 @@
       "market_potential": "medium"
     },
     {
-      "id": "c81fd3653040",
-      "title": "India's Water Security: Bridging Agricultural and Urban Efficiency",
-      "summary": "India's Water Security: Bridging Agricultural and Urban Efficiency orfonline.org",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-09",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Launch a cold chain logistics network for perishable produce in underserved rural corridors.",
-      "solution": "Apply for NABARD grants for cold chain infrastructure. Partner with Kisan Rails for long-distance transport.",
-      "market_potential": "medium"
-    },
-    {
       "id": "6c0d90a46f25",
       "title": "Five ways India is rethinking public health for a changing world",
       "summary": "Five ways India is rethinking public health for a changing world Hindustan Times",
@@ -5519,18 +5663,6 @@
       "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
       "business_opportunity": "Develop an affordable telemedicine platform targeting rural India, connecting patients with specialists via low-bandwidth video.",
       "solution": "Partner with PHCs (Primary Health Centres) and ASHA workers for last-mile delivery. Use government health data APIs for targeting.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "d2360578a4c8",
-      "title": "India's cropped area, women's land ownership rise in agriculture census",
-      "summary": "India's cropped area, women's land ownership rise in agriculture census Business Standard",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-09",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
-      "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
       "market_potential": "medium"
     },
     {
@@ -5867,138 +5999,6 @@
       "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
       "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
       "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "9bc265f55870",
-      "title": "Farm growth may hit 11-year low of 1.2% in FY27, hurt rural demand: Icra",
-      "summary": "Farm growth may hit 11-year low of 1.2% in FY27, hurt rural demand: Icra Business Standard",
-      "category": "agriculture",
-      "source": "Google News",
-      "date": "2026-12-09",
-      "root_cause": "Farm distress is rooted in fragmented landholdings, dependence on monsoons, lack of cold chain infrastructure, exploitative middlemen, inadequate crop insurance, and poor access to credit and modern technology.",
-      "business_opportunity": "Develop soil health monitoring kits with mobile app integration for real-time recommendations.",
-      "solution": "Collaborate with Soil Health Card scheme for baseline data. Offer freemium model with premium advisory tier.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "6b191e094fa4",
-      "title": "Pollution in India | Causes, Impact, Solutions, PM2.5, & AQI",
-      "summary": "Pollution in India | Causes, Impact, Solutions, PM2.5, & AQI Britannica",
-      "category": "environment",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "Environmental degradation stems from rapid urbanization, weak enforcement of pollution laws, inadequate waste management infrastructure, industrial emissions, and over-reliance on fossil fuels.",
-      "business_opportunity": "Create a carbon credit marketplace for Indian SMEs and agricultural operations.",
-      "solution": "Leverage CCTS (Indian Carbon Trading Scheme) framework. Start with agriculture and renewable energy sectors.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "709ea6af668e",
-      "title": "List of Government Schemes in India 2027, Benefits, Criteria",
-      "summary": "List of Government Schemes in India 2027, Benefits, Criteria Vajiram & Ravi",
-      "category": "infrastructure",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "Infrastructure gaps result from rapid urban migration outpacing city planning, bureaucratic delays in project execution, land acquisition challenges, insufficient municipal funding, and fragmented governance.",
-      "business_opportunity": "Launch a last-mile delivery infrastructure for rural e-commerce using local transport networks.",
-      "solution": "Partner with India Post and CSC (Common Service Centres) for rural reach. Use electric vehicles for last-mile delivery.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "e525676b09e0",
-      "title": "Deep-tech investments, cross-border acquisitions to shape India's startup ecosystem: Navyug Global Ventures' G.N. Madhu",
-      "summary": "Deep-tech investments, cross-border acquisitions to shape India's startup ecosystem: Navyug Global Ventures' G.N. Madhu ETLegalWorld",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "97a38a3dad6a",
-      "title": "India's microfinance sector targets 18-20% FY26-FY29 CAGR",
-      "summary": "India's microfinance sector targets 18-20% FY26-FY29 CAGR Multibagg AI",
-      "category": "finance",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "Financial exclusion persists due to low financial literacy, limited banking access in rural areas, lack of formal credit history for the poor, complex regulatory requirements, and distrust of formal financial institutions.",
-      "business_opportunity": "Launch a crop insurance tech platform simplifying claim filing for smallholder farmers.",
-      "solution": "Integrate with PMFBY (Pradhan Mantri Fasal Bima Yojana). Use satellite and weather data for automated claim assessment.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "acd6062661df",
-      "title": "Only 36 of 160 global blockbuster drugs have meaningful presence in India: Bain & Co",
-      "summary": "Only 36 of 160 global blockbuster drugs have meaningful presence in India: Bain & Co Deccan Herald",
-      "category": "health",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "India's healthcare challenges stem from inadequate public health infrastructure, low government spending (around 2% of GDP), shortage of doctors in rural areas, and limited health insurance penetration among the population.",
-      "business_opportunity": "Create a health insurance micro-product for low-income families with simple claim processes via mobile apps.",
-      "solution": "Integrate with Ayushman Bharat scheme for subsidized access. Build trust via local language support and community health camps.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "127040987345",
-      "title": "Defence Minister Rajnath Singh Inaugurates Missile Tech Startup",
-      "summary": "Defence Minister Rajnath Singh Inaugurates Missile Tech Startup Bisinfotech",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
-      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "1cde6a58d978",
-      "title": "Food, drinks brands face tougher health-claim guidelines in India - just",
-      "summary": "Food, drinks brands face tougher health-claim guidelines in India just-food.com",
-      "category": "nutrition",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Develop affordable nutrition monitoring wearables or apps for pregnant women and children.",
-      "solution": "Partner with SHGs (Self-Help Groups) for community-level monitoring and data collection.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "029f3d95c5d3",
-      "title": "Supreme Court orders risk warning labels on food packaging",
-      "summary": "Supreme Court orders risk warning labels on food packaging Law.asia",
-      "category": "nutrition",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "Malnutrition persists due to poverty, lack of dietary diversity, poor sanitation, inadequate public distribution systems, and limited awareness about balanced nutrition among rural and urban poor populations.",
-      "business_opportunity": "Create a supply chain platform connecting local farmers directly to school mid-day meal programs.",
-      "solution": "Use FPOs (Farmer Producer Organizations) for sourcing. Apply for FSSAI grants for fortification research.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "4ff3b51cacd0",
-      "title": "Deep-tech investments, cross-border acquisitions to shape India's startup ecosystem: Navyug Global Ventures'..",
-      "summary": "Deep-tech investments, cross-border acquisitions to shape India's startup ecosystem: Navyug Global Ventures'.. ETLegalWorld",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Build digital infrastructure solutions for small businesses to adopt e-commerce in underserved regions.",
-      "solution": "Target MSME clusters identified by the Ministry. Offer freemium model with UPI-based payments.",
-      "market_potential": "medium"
-    },
-    {
-      "id": "b05e1c1b7b88",
-      "title": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026",
-      "summary": "60 Funds, $10.2 Bn: Deeptech, AI Emerge As Clear Favourites in 2026 Inc42",
-      "category": "technology",
-      "source": "Google News",
-      "date": "2026-12-08",
-      "root_cause": "India's digital divide is driven by uneven internet penetration, low digital literacy in rural areas, insufficient tech infrastructure in smaller cities, and regulatory complexity for startups.",
-      "business_opportunity": "Develop low-cost IoT solutions for agriculture, enabling precision farming for smallholder farmers.",
-      "solution": "Partner with KVKs (Krishi Vigyan Kendras) for farmer onboarding. Use satellite + drone data for insights.",
       "market_potential": "medium"
     }
   ]
